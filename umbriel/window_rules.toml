@@ -35,3 +35,11 @@ default_workspace = "CHAT"
 [[window_rule]]
 match.app_id = "^[sS]team$|^[iI]tch$"
 default_workspace = "GAMING"
+
+[[window_rule]]
+match.app_id = "^[lL]ibrewolf$"
+default_workspace = "WEB"
+
+[[window_rule]]
+match.app_id = "^[zZ]ed$|^com.obsproject.Studio$|^code-oss$|^code$"
+default_workspace = "DEVELOPMENT"
