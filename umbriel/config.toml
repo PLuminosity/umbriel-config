@@ -1,6 +1,9 @@
 [include.optional]
 files = ["keybinds.toml", "window_rules.toml", "noctalia.toml"]
 
+[general]
+show_cheatsheet = false
+
 [layout]
 mode = "scrolling"
 gap = 8
