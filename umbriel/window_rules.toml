@@ -1,6 +1,3 @@
-[[window_rule]]            
-match.app_id = "^Spotify$" 
-default_workspace = "MUSIC"
 [[window_rule]]
 blur = true
 opacity = 0.95
@@ -28,9 +25,13 @@ default_focused = false
 default_pinned = true
 
 [[window_rule]]
-match.app_id = "^Spotify$"
+match.app_id = "^[sS]potify$"
 default_workspace = "MUSIC"
 
 [[window_rule]]            
-match.app_id = "^vesktop$" 
+match.app_id = "^[vV]esktop$" 
 default_workspace = "CHAT"
+
+[[window_rule]]
+match.app_id = "^[sS]team$|^[iI]tch$"
+default_workspace = "GAMING"

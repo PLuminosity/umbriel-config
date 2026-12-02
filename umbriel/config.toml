@@ -11,7 +11,7 @@ position = [0, 0]
 scale = 1
 focus_at_startup = true
 vrr = "fullscreen"
-workspaces = "dynamic"
+workspaces = ["MUSIC", "CHAT", "GAMING", "WEB", "DEVELOPMENT"]
 
 [[workspace]]
 name = "MUSIC"
@@ -20,6 +20,20 @@ layout.mode = "master"
 [[workspace]]
 name = "CHAT"
 layout.mode = "scrolling"
+layout.scrolling.center_focused = "always"
+
+[[workspace]]
+name = "GAMING"
+layout.mode = "stacking"
+
+[[workspace]]
+name = "WEB"
+layout.mode = "scrolling"
+
+[[workspace]]
+name = "DEVELOPMENT"
+layout.mode = "scrolling"
+layout.scrolling.center_focused = "always"
 
 [overview]
 zoom = 0.5
