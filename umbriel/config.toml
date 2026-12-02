@@ -1,0 +1,88 @@
+[include.optional]
+files = ["keybinds.toml", "window_rules.toml", "noctalia.toml"]
+
+[layout]
+mode = "scrolling"
+gap = 8
+
+[output.DP-2]
+mode = "1920x1080@143.981"
+position = [0, 0]
+scale = 1
+focus_at_startup = true
+vrr = "fullscreen"
+workspaces = "dynamic"
+
+[[workspace]]
+name = "MUSIC"
+layout.mode = "master"
+
+[[workspace]]
+name = "CHAT"
+layout.mode = "scrolling"
+
+[overview]
+zoom = 0.5
+scroll_factor_horizontal = 1.0
+scroll_factor_vertical = 1.0
+background_blur = true
+workspace_wallpaper = true
+shortcuts = true
+shortcut_keys = "1234567890"
+
+[input.keyboard]
+layout = "us, cz, us"
+variant = ", , dvorak"
+options = "grp:alt_shift_toggle"
+repeat_rate = 25
+repeat_delay = 600
+track_layout = "global"
+
+[input.mouse]
+natural_scroll = false
+
+[input.focus]
+follows_mouse = "off"
+follows_mouse_max_scroll = 0.5
+hover_raises = true
+
+[input.cursor]
+theme = ""
+size = 24
+hardware_cursor = true
+follows_focus = false
+hide_when_typing = false
+hide_timeout_ms = 0
+
+[appearance]
+border_width = 3
+corner_radius = 0
+drag_opacity = 0.90
+prefer_no_csd = true
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 2
+radius = 5
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
+
+# Show title bars unless the app draws its own
+[appearance.title_bar]
+mode = "on"
+height = 28
+font = "inter 10"
+title_align = "left"
+button_position = "right"
+buttons = ["minimize", "maximize", "close"]
+button_size = -1
+button_gap = 8
+button_padding = -1
+button_corner_radius = 5
+button_glyph = "hover"
+button_glyph_size = -1
+button_glyph_stroke = -1
+button_background = true
